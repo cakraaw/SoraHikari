@@ -54,7 +54,7 @@
     {
       n: "",
       photo: "MEMBER/yuriii.jpg",
-      name: "Yuri",
+      name: "yurichiie_",
       color: "#F2A9A9",
       bio: "biodata/yuri.html",
       ig: "https://www.instagram.com/yurichiie_/"
