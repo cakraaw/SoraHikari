@@ -50,6 +50,14 @@
       color: "#D9AF54",
       bio: "biodata/millilleta.html",
       ig: "https://www.instagram.com/millilleta/"
+    },
+    {
+      n: "",
+      photo: "MEMBER/yuriii.jpg",
+      name: "Yuri",
+      color: "#F2A9A9",
+      bio: "biodata/yuri.html",
+      ig: "https://www.instagram.com/yurichiie_/"
     }
   ];
 
